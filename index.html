@@ -43,5 +43,13 @@
   document.querySelector('#projects .card').addEventListener('click', () => {
     window.open('https://tic-tac-toe-gamma-three-39.vercel.app', '_blank', 'noopener,noreferrer');
   });
+  const memoryCard = document.querySelectorAll('#projects .card')[2];
+  const memoryLink = document.createElement('a');
+  memoryLink.className = 'card project-link';
+  memoryLink.href = 'https://memory-card-game-session-5-mxjb.vercel.app/trading-cards.html';
+  memoryLink.target = '_blank';
+  memoryLink.rel = 'noopener noreferrer';
+  memoryLink.innerHTML = memoryCard.innerHTML.replace('art · 03', 'memory game · 03').replace('Sketchbook', 'Ultimate memory game').replace('Drawings, doodles, and happy accidents.', 'Can you match all the cards?').replace('view work', 'play game');
+  memoryCard.replaceWith(memoryLink);
 </script>
 </body></html>
